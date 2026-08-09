@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "crypto_audit_server.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "crypto_audit_server.py"
+    }
+  ]
+}
